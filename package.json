@@ -1,0 +1,28 @@
+{
+  "name": "se3040-lab03",
+  "version": "1.0.0",
+  "description": "Lab 03 - NodeJS and GitHub Flow",
+  "homepage": "https://github.com/Nikshan0702/se3040-lab03#readme",
+  "bugs": {
+    "url": "https://github.com/Nikshan0702/se3040-lab03/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nikshan0702/se3040-lab03.git"
+  },
+  "license": "ISC",
+  "author": "IT23264434",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "read-file": "node examples/read-file.js",
+    "write-file": "node examples/write-file.js",
+    "web-server": "node examples/web-server.js",
+    "http-request": "node examples/http-request.js",
+    "use-module": "node examples/use-module.js",
+    "promises": "node examples/promises.js",
+    "async-await": "node examples/async-await.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
